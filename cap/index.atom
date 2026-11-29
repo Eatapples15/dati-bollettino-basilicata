@@ -2,15 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://eatapples15.github.io/dati-bollettino-basilicata/cap/index.atom</id>
   <title>SicurBas - Allerte meteo-idrogeologiche Regione Basilicata (CAP)</title>
-  <updated>2026-11-27T11:46:00+01:00</updated>
+  <updated>2026-11-29T11:46:00+01:00</updated>
   <author><name>SicurBas - ripubblicazione non ufficiale del Bollettino di Criticita&apos;, Regione Basilicata</name></author>
   <link rel="self" href="https://eatapples15.github.io/dati-bollettino-basilicata/cap/index.atom"/>
-  <entry>
-    <id>sicurbas-cap-basi-d-20261127T114600+0100-5350</id>
-    <title>Cessata allerta - Zona D</title>
-    <updated>2026-11-27T11:46:00+01:00</updated>
-    <published>2026-11-25T12:46:00+01:00</published>
-    <link rel="alternate" type="application/cap+xml" href="alerts/sicurbas-cap-basi-d-20261127T114600+0100-5350.xml"/>
-    <summary>Cessata allerta - Zona D - Bollettino di criticita' Regione Basilicata.</summary>
-  </entry>
+
 </feed>
