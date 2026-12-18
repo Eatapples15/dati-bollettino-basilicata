@@ -1663,5 +1663,10 @@
     "d": "2026-12-17",
     "f": "2026/12/17.json",
     "max_criticality": "green"
+  },
+  {
+    "d": "2026-12-18",
+    "f": "2026/12/18.json",
+    "max_criticality": "green"
   }
 ]
