@@ -43,10 +43,9 @@
             "rischio_domani": "Assenza di fenomeni significativi"
         }
     },
+    "url_bollettino": "https://centrofunzionale.regione.basilicata.it/ew/ew_pdf/a/Bollettino_Criticita_Regione_Basilicata_19_12_2026.pdf",
     "data_bollettino": "19/12/2026",
-    "validita_inizio": "19/12/2026",
-    "validita_fine": "19/12/2026",
-    "url_bollettino": "https://github.com/pcm-dpc/DPC-Bollettini-Criticita-Idrogeologica-Idraulica",
-    "fonte": "dpc_nazionale",
-    "generato_il": "2026-12-19T18:36:38Z"
+    "validita_inizio": "ore 14:00 del 19/12/2026",
+    "validita_fine": "ore 23:59 del 20/12/2026",
+    "generato_il": "2026-12-19T19:35:06Z"
 }
