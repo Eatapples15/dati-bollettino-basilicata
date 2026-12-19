@@ -47,5 +47,9 @@
     "data_bollettino": "18/12/2026",
     "validita_inizio": "ore 14:00 del 18/12/2026",
     "validita_fine": "ore 23:59 del 19/12/2026",
+<<<<<<< Updated upstream
     "generato_il": "2026-12-19T10:05:53Z"
+=======
+    "generato_il": "2026-12-19T10:06:36Z"
+>>>>>>> Stashed changes
 }
