@@ -1,5 +1,5 @@
 {
-    "ultimo_aggiornamento": "19/12/2026 23:09",
+    "ultimo_aggiornamento": "20/12/2026 01:11",
     "sensori": {
         "pluviometria": {
             "dati": [
@@ -94,8 +94,8 @@
                     "serie": [
                         "0.4 mm",
                         "0.0 mm",
-                        "0.2 mm",
-                        "0.2 mm",
+                        "0.0 mm",
+                        "0.0 mm",
                         "0.2 mm",
                         "0.4 mm"
                     ],
@@ -124,7 +124,7 @@
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.2 mm",
+                        "0.0 mm",
                         "0.2 mm"
                     ],
                     "data": "SELE"
@@ -202,14 +202,14 @@
                 {
                     "id": "652700",
                     "nome": "BRADANO SERRAMARINA",
-                    "valore": "0.2 mm",
+                    "valore": "0.0 mm",
                     "serie": [
-                        "0.2 mm",
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.2 mm"
+                        "0.0 mm",
+                        "0.0 mm"
                     ],
                     "data": "BRADANO"
                 },
@@ -277,8 +277,8 @@
                         "6.4 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.4 mm",
-                        "6.4 mm",
+                        "0.0 mm",
+                        "4.0 mm",
                         "6.4 mm"
                     ],
                     "data": "AGRI"
@@ -348,7 +348,7 @@
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "1.4 mm",
+                        "1.2 mm",
                         "1.6 mm"
                     ],
                     "data": "SELE"
@@ -471,10 +471,10 @@
                     "valore": "3.6 mm",
                     "serie": [
                         "3.6 mm",
+                        "0.0 mm",
                         "0.2 mm",
                         "0.2 mm",
-                        "0.2 mm",
-                        "2.8 mm",
+                        "1.8 mm",
                         "3.6 mm"
                     ],
                     "data": "AGRI"
@@ -558,7 +558,7 @@
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.4 mm",
+                        "0.0 mm",
                         "0.4 mm"
                     ],
                     "data": "BASENTO"
@@ -628,7 +628,7 @@
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.8 mm",
+                        "0.4 mm",
                         "0.8 mm"
                     ],
                     "data": "AGRI"
@@ -642,7 +642,7 @@
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.4 mm",
+                        "0.2 mm",
                         "0.4 mm"
                     ],
                     "data": "AGRI"
@@ -908,7 +908,7 @@
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.8 mm",
+                        "0.6 mm",
                         "1.0 mm"
                     ],
                     "data": ""
@@ -963,9 +963,9 @@
                         "-",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.0 mm",
-                        "0.0 mm",
-                        "0.0 mm"
+                        "0.2 mm",
+                        "3.0 mm",
+                        "6.2 mm"
                     ],
                     "data": "OFANTO"
                 },
@@ -978,7 +978,7 @@
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "1.0 mm",
+                        "0.8 mm",
                         "1.0 mm"
                     ],
                     "data": "TANAGRO"
@@ -1118,8 +1118,8 @@
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.0 mm",
-                        "0.0 mm"
+                        "0.2 mm",
+                        "0.4 mm"
                     ],
                     "data": "OFANTO"
                 },
@@ -1230,7 +1230,7 @@
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.8 mm",
+                        "0.6 mm",
                         "0.8 mm"
                     ],
                     "data": "AGRI"
@@ -1328,7 +1328,7 @@
                         "0.0 mm",
                         "0.0 mm",
                         "0.0 mm",
-                        "0.4 mm",
+                        "0.2 mm",
                         "0.4 mm"
                     ],
                     "data": "TANAGRO"
@@ -1480,9 +1480,9 @@
                 {
                     "id": "652900",
                     "nome": "AGRI A ROCCANOVA",
-                    "valore": "0.71 m",
+                    "valore": "0.70 m",
                     "serie": [
-                        "0.71 m"
+                        "0.70 m"
                     ],
                     "data": "AGRI"
                 },
@@ -1534,9 +1534,9 @@
                 {
                     "id": "652600",
                     "nome": "BRADANO PONTE COLONNA",
-                    "valore": "0.31 m",
+                    "valore": "0.30 m",
                     "serie": [
-                        "0.31 m"
+                        "0.30 m"
                     ],
                     "data": "BRADANO"
                 },
@@ -1579,9 +1579,9 @@
                 {
                     "id": "204000",
                     "nome": "CAVONE SS106",
-                    "valore": "2.14 m",
+                    "valore": "2.13 m",
                     "serie": [
-                        "2.14 m"
+                        "2.13 m"
                     ],
                     "data": "CAVONE"
                 },
@@ -1597,27 +1597,27 @@
                 {
                     "id": "907100",
                     "nome": "D_PERTUSILLO GRUMENTINO",
-                    "valore": "0.25 m",
+                    "valore": "0.24 m",
                     "serie": [
-                        "0.25 m"
+                        "0.24 m"
                     ],
                     "data": ""
                 },
                 {
                     "id": "275500",
                     "nome": "EPISCOPIA-PIZZUTELLO",
-                    "valore": "1.03 m",
+                    "valore": "1.04 m",
                     "serie": [
-                        "1.03 m"
+                        "1.04 m"
                     ],
                     "data": "SINNI"
                 },
                 {
                     "id": "698800",
                     "nome": "F.MELANDRO S.ANGELO LE FRATTE",
-                    "valore": "0.02 m",
+                    "valore": "0.04 m",
                     "serie": [
-                        "0.02 m"
+                        "0.04 m"
                     ],
                     "data": "SELE"
                 },
@@ -1633,9 +1633,9 @@
                 {
                     "id": "240600",
                     "nome": "GRASSANO SCALO",
-                    "valore": "2.18 m",
+                    "valore": "2.17 m",
                     "serie": [
-                        "2.18 m"
+                        "2.17 m"
                     ],
                     "data": "BASENTO"
                 },
@@ -1669,9 +1669,9 @@
                 {
                     "id": "905400",
                     "nome": "I_MAGLIA",
-                    "valore": "1.03 m",
+                    "valore": "1.02 m",
                     "serie": [
-                        "1.03 m"
+                        "1.02 m"
                     ],
                     "data": ""
                 },
@@ -1687,36 +1687,36 @@
                 {
                     "id": "927700",
                     "nome": "I_PISTICCI SCALO ARPAB",
-                    "valore": "2.12 m",
+                    "valore": "2.11 m",
                     "serie": [
-                        "2.12 m"
+                        "2.11 m"
                     ],
                     "data": ""
                 },
                 {
                     "id": "905800",
                     "nome": "I_PONTE MALLARDO",
-                    "valore": "4.92 m",
+                    "valore": "4.82 m",
                     "serie": [
-                        "4.92 m"
+                        "4.82 m"
                     ],
                     "data": ""
                 },
                 {
                     "id": "905700",
                     "nome": "I_SCIAURA",
-                    "valore": "0.03 m",
+                    "valore": "0.02 m",
                     "serie": [
-                        "0.03 m"
+                        "0.02 m"
                     ],
                     "data": ""
                 },
                 {
                     "id": "905900",
                     "nome": "I_TORRENTE BASENTELLO",
-                    "valore": "0.35 m",
+                    "valore": "0.36 m",
                     "serie": [
-                        "0.35 m"
+                        "0.36 m"
                     ],
                     "data": ""
                 },
@@ -1750,27 +1750,27 @@
                 {
                     "id": "652800",
                     "nome": "OFANTO A MONTICCHIO",
-                    "valore": "1.26 m",
+                    "valore": "1.25 m",
                     "serie": [
-                        "1.26 m"
+                        "1.25 m"
                     ],
                     "data": "OFANTO"
                 },
                 {
                     "id": "387900",
                     "nome": "POTENZA Q.A.",
-                    "valore": "0.12 m",
+                    "valore": "0.11 m",
                     "serie": [
-                        "0.12 m"
+                        "0.11 m"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "481100",
                     "nome": "S.DEMETRIO",
-                    "valore": "0.42 m",
+                    "valore": "0.44 m",
                     "serie": [
-                        "0.42 m"
+                        "0.44 m"
                     ],
                     "data": "BASENTO"
                 },
@@ -1844,63 +1844,63 @@
                 {
                     "id": "653100",
                     "nome": "ABRIOLA A SELLATA PIERFAONE",
-                    "valore": "5.4 °C",
+                    "valore": "5.7 °C",
                     "serie": [
-                        "5.4 °C"
+                        "5.7 °C"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "639400",
                     "nome": "AGRI A VALLE GANNANO",
-                    "valore": "10.6 °C",
+                    "valore": "10.9 °C",
                     "serie": [
-                        "10.6 °C"
+                        "10.9 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "647100",
                     "nome": "AGRI SS 106",
-                    "valore": "9.7 °C",
+                    "valore": "10.8 °C",
                     "serie": [
-                        "9.7 °C"
+                        "10.8 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "179900",
                     "nome": "ALBANO DI LUCANIA",
-                    "valore": "11.4 °C",
+                    "valore": "11.2 °C",
                     "serie": [
-                        "11.4 °C"
+                        "11.2 °C"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "699400",
                     "nome": "ANZI",
-                    "valore": "10.0 °C",
+                    "valore": "10.1 °C",
                     "serie": [
-                        "10.0 °C"
+                        "10.1 °C"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "947000",
                     "nome": "ATELLA ARPAB",
-                    "valore": "13.2 °C",
+                    "valore": "13.7 °C",
                     "serie": [
-                        "13.2 °C"
+                        "13.7 °C"
                     ],
                     "data": "BRADANO"
                 },
                 {
                     "id": "419800",
                     "nome": "BALVANO",
-                    "valore": "13.1 °C",
+                    "valore": "12.7 °C",
                     "serie": [
-                        "13.1 °C"
+                        "12.7 °C"
                     ],
                     "data": "SELE"
                 },
@@ -1916,9 +1916,9 @@
                 {
                     "id": "240400",
                     "nome": "BASENTO SS 106",
-                    "valore": "13.3 °C",
+                    "valore": "14.1 °C",
                     "serie": [
-                        "13.3 °C"
+                        "14.1 °C"
                     ],
                     "data": "BASENTO"
                 },
@@ -1934,81 +1934,81 @@
                 {
                     "id": "230600",
                     "nome": "BRADANO FREATIMETRO",
-                    "valore": "13.5 °C",
+                    "valore": "15.7 °C",
                     "serie": [
-                        "13.5 °C"
+                        "15.7 °C"
                     ],
                     "data": "BRADANO"
                 },
                 {
                     "id": "417900",
                     "nome": "BRADANO SS106",
-                    "valore": "14.1 °C",
+                    "valore": "15.9 °C",
                     "serie": [
-                        "14.1 °C"
+                        "15.9 °C"
                     ],
                     "data": "BRADANO"
                 },
                 {
                     "id": "419900",
                     "nome": "BRIENZA",
-                    "valore": "10.7 °C",
+                    "valore": "11.3 °C",
                     "serie": [
-                        "10.7 °C"
+                        "11.3 °C"
                     ],
                     "data": "TANAGRO"
                 },
                 {
                     "id": "179800",
                     "nome": "CAMPOMAGGIORE",
-                    "valore": "15.0 °C",
+                    "valore": "14.5 °C",
                     "serie": [
-                        "15.0 °C"
+                        "14.5 °C"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "331200",
                     "nome": "CASTELSARACENO",
-                    "valore": "8.8 °C",
+                    "valore": "8.2 °C",
                     "serie": [
-                        "8.8 °C"
+                        "8.2 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "275600",
                     "nome": "CASTROCUCCO",
-                    "valore": "14.1 °C",
+                    "valore": "12.9 °C",
                     "serie": [
-                        "14.1 °C"
+                        "12.9 °C"
                     ],
                     "data": "NOCE"
                 },
                 {
                     "id": "275500",
                     "nome": "EPISCOPIA-PIZZUTELLO",
-                    "valore": "13.7 °C",
+                    "valore": "9.8 °C",
                     "serie": [
-                        "13.7 °C"
+                        "9.8 °C"
                     ],
                     "data": "SINNI"
                 },
                 {
                     "id": "698800",
                     "nome": "F.MELANDRO S.ANGELO LE FRATTE",
-                    "valore": "13.3 °C",
+                    "valore": "14.2 °C",
                     "serie": [
-                        "13.3 °C"
+                        "14.2 °C"
                     ],
                     "data": "SELE"
                 },
                 {
                     "id": "177100",
                     "nome": "FERRANDINA SP",
-                    "valore": "13.7 °C",
+                    "valore": "13.3 °C",
                     "serie": [
-                        "13.7 °C"
+                        "13.3 °C"
                     ],
                     "data": "BASENTO"
                 },
@@ -2033,9 +2033,9 @@
                 {
                     "id": "948800",
                     "nome": "GENZANO DI LUCANIA ARPAB",
-                    "valore": "11.7 °C",
+                    "valore": "11.4 °C",
                     "serie": [
-                        "11.7 °C"
+                        "11.4 °C"
                     ],
                     "data": "BRADANO"
                 },
@@ -2060,9 +2060,9 @@
                 {
                     "id": "482200",
                     "nome": "GORGOGLIONE",
-                    "valore": "8.4 °C",
+                    "valore": "8.6 °C",
                     "serie": [
-                        "8.4 °C"
+                        "8.6 °C"
                     ],
                     "data": "AGRI"
                 },
@@ -2078,9 +2078,9 @@
                 {
                     "id": "240700",
                     "nome": "GRASSANO SP",
-                    "valore": "12.7 °C",
+                    "valore": "13.0 °C",
                     "serie": [
-                        "12.7 °C"
+                        "13.0 °C"
                     ],
                     "data": "BASENTO"
                 },
@@ -2096,27 +2096,27 @@
                 {
                     "id": "699200",
                     "nome": "GUARDIA PERTICARA",
-                    "valore": "10.7 °C",
+                    "valore": "11.0 °C",
                     "serie": [
-                        "10.7 °C"
+                        "11.0 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "55200",
                     "nome": "IRSINA",
-                    "valore": "12.2 °C",
+                    "valore": "12.6 °C",
                     "serie": [
-                        "12.2 °C"
+                        "12.6 °C"
                     ],
                     "data": "BRADANO"
                 },
                 {
                     "id": "55100",
                     "nome": "LAGONEGRO",
-                    "valore": "10.9 °C",
+                    "valore": "10.4 °C",
                     "serie": [
-                        "10.9 °C"
+                        "10.4 °C"
                     ],
                     "data": "NOCE"
                 },
@@ -2141,9 +2141,9 @@
                 {
                     "id": "947900",
                     "nome": "MARATEA ARPAB",
-                    "valore": "14.3 °C",
+                    "valore": "12.4 °C",
                     "serie": [
-                        "14.3 °C"
+                        "12.4 °C"
                     ],
                     "data": "NOCE"
                 },
@@ -2159,36 +2159,36 @@
                 {
                     "id": "277300",
                     "nome": "MARSICO NUOVO",
-                    "valore": "11.6 °C",
+                    "valore": "11.4 °C",
                     "serie": [
-                        "11.6 °C"
+                        "11.4 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "948000",
                     "nome": "MARSICOVETERE ARPAB",
-                    "valore": "8.7 °C",
+                    "valore": "8.4 °C",
                     "serie": [
-                        "8.7 °C"
+                        "8.4 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "948100",
                     "nome": "MASCHITO ARPAB",
-                    "valore": "11.6 °C",
+                    "valore": "12.2 °C",
                     "serie": [
-                        "11.6 °C"
+                        "12.2 °C"
                     ],
                     "data": "BRADANO"
                 },
                 {
                     "id": "55000",
                     "nome": "MATERA",
-                    "valore": "12.9 °C",
+                    "valore": "12.5 °C",
                     "serie": [
-                        "12.9 °C"
+                        "12.5 °C"
                     ],
                     "data": "BRADANO"
                 },
@@ -2204,18 +2204,18 @@
                 {
                     "id": "948300",
                     "nome": "MELFI ARPAB",
-                    "valore": "14.3 °C",
+                    "valore": "14.1 °C",
                     "serie": [
-                        "14.3 °C"
+                        "14.1 °C"
                     ],
                     "data": ""
                 },
                 {
                     "id": "948400",
                     "nome": "MIGLIONICO ARPAB",
-                    "valore": "14.0 °C",
+                    "valore": "13.8 °C",
                     "serie": [
-                        "14.0 °C"
+                        "13.8 °C"
                     ],
                     "data": "BRADANO"
                 },
@@ -2231,9 +2231,9 @@
                 {
                     "id": "948600",
                     "nome": "MONTEMURRO ARPAB",
-                    "valore": "11.5 °C",
+                    "valore": "10.8 °C",
                     "serie": [
-                        "11.5 °C"
+                        "10.8 °C"
                     ],
                     "data": "AGRI"
                 },
@@ -2249,33 +2249,42 @@
                 {
                     "id": "54900",
                     "nome": "NOEPOLI",
-                    "valore": "11.8 °C",
+                    "valore": "12.3 °C",
                     "serie": [
-                        "11.8 °C"
+                        "12.3 °C"
                     ],
                     "data": "SINNI"
                 },
                 {
                     "id": "948700",
                     "nome": "OLIVETO LUCANO ARPAB",
-                    "valore": "1.6 °C",
+                    "valore": "11.4 °C",
                     "serie": [
-                        "1.6 °C"
+                        "11.4 °C"
                     ],
                     "data": "CAVONE"
                 },
                 {
                     "id": "418000",
                     "nome": "OPPIDO LUCANO",
-                    "valore": "11.5 °C",
+                    "valore": "10.9 °C",
                     "serie": [
-                        "11.5 °C"
+                        "10.9 °C"
                     ],
                     "data": "OFANTO"
                 },
                 {
                     "id": "907900",
                     "nome": "P_CANCELLARA",
+                    "valore": "11.5 °C",
+                    "serie": [
+                        "11.5 °C"
+                    ],
+                    "data": ""
+                },
+                {
+                    "id": "907700",
+                    "nome": "P_CORLETO PERTICARA",
                     "valore": "10.6 °C",
                     "serie": [
                         "10.6 °C"
@@ -2283,38 +2292,29 @@
                     "data": ""
                 },
                 {
-                    "id": "907700",
-                    "nome": "P_CORLETO PERTICARA",
-                    "valore": "10.4 °C",
-                    "serie": [
-                        "10.4 °C"
-                    ],
-                    "data": ""
-                },
-                {
                     "id": "907800",
                     "nome": "P_SELLATA",
-                    "valore": "6.3 °C",
+                    "valore": "6.6 °C",
                     "serie": [
-                        "6.3 °C"
+                        "6.6 °C"
                     ],
                     "data": ""
                 },
                 {
                     "id": "908000",
                     "nome": "P_TOLVE",
-                    "valore": "12.3 °C",
+                    "valore": "12.4 °C",
                     "serie": [
-                        "12.3 °C"
+                        "12.4 °C"
                     ],
                     "data": ""
                 },
                 {
                     "id": "418300",
                     "nome": "PALAZZO S.GERVASIO",
-                    "valore": "11.6 °C",
+                    "valore": "13.1 °C",
                     "serie": [
-                        "11.6 °C"
+                        "13.1 °C"
                     ],
                     "data": "OFANTO"
                 },
@@ -2330,63 +2330,63 @@
                 {
                     "id": "419700",
                     "nome": "PICERNO",
-                    "valore": "12.1 °C",
+                    "valore": "12.4 °C",
                     "serie": [
-                        "12.1 °C"
+                        "12.4 °C"
                     ],
                     "data": "TANAGRO"
                 },
                 {
                     "id": "948900",
                     "nome": "PIETRAPERTOSA ARPAB",
-                    "valore": "10.3 °C",
+                    "valore": "10.5 °C",
                     "serie": [
-                        "10.3 °C"
+                        "10.5 °C"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "858200",
                     "nome": "POMARICO FRANA",
-                    "valore": "15.1 °C",
+                    "valore": "13.8 °C",
                     "serie": [
-                        "15.1 °C"
+                        "13.8 °C"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "83800",
                     "nome": "POTENZA",
-                    "valore": "10.6 °C",
+                    "valore": "10.8 °C",
                     "serie": [
-                        "10.6 °C"
+                        "10.8 °C"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "387900",
                     "nome": "POTENZA Q.A.",
-                    "valore": "10.6 °C",
+                    "valore": "9.6 °C",
                     "serie": [
-                        "10.6 °C"
+                        "9.6 °C"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "332500",
                     "nome": "ROCCANOVA",
-                    "valore": "11.4 °C",
+                    "valore": "10.3 °C",
                     "serie": [
-                        "11.4 °C"
+                        "10.3 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "699100",
                     "nome": "ROTONDA",
-                    "valore": "12.7 °C",
+                    "valore": "10.8 °C",
                     "serie": [
-                        "12.7 °C"
+                        "10.8 °C"
                     ],
                     "data": "LAO"
                 },
@@ -2402,9 +2402,9 @@
                 {
                     "id": "481100",
                     "nome": "S.DEMETRIO",
-                    "valore": "11.5 °C",
+                    "valore": "8.9 °C",
                     "serie": [
-                        "11.5 °C"
+                        "8.9 °C"
                     ],
                     "data": "BASENTO"
                 },
@@ -2420,18 +2420,18 @@
                 {
                     "id": "417800",
                     "nome": "S.MAURO FORTE",
-                    "valore": "13.1 °C",
+                    "valore": "13.5 °C",
                     "serie": [
-                        "13.1 °C"
+                        "13.5 °C"
                     ],
                     "data": "CAVONE"
                 },
                 {
                     "id": "699000",
                     "nome": "SALANDRA",
-                    "valore": "12.1 °C",
+                    "valore": "12.4 °C",
                     "serie": [
-                        "12.1 °C"
+                        "12.4 °C"
                     ],
                     "data": "BASENTO"
                 },
@@ -2465,99 +2465,99 @@
                 {
                     "id": "949700",
                     "nome": "SATRIANO DI LUCANIA ARPAB",
-                    "valore": "11.8 °C",
+                    "valore": "12.7 °C",
                     "serie": [
-                        "11.8 °C"
+                        "12.7 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "767300",
                     "nome": "SPINOSO",
-                    "valore": "11.2 °C",
+                    "valore": "10.9 °C",
                     "serie": [
-                        "11.2 °C"
+                        "10.9 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "54800",
                     "nome": "STIGLIANO",
-                    "valore": "10.7 °C",
+                    "valore": "10.9 °C",
                     "serie": [
-                        "10.7 °C"
+                        "10.9 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "233200",
                     "nome": "TERRA MONTONATA",
-                    "valore": "13.4 °C",
+                    "valore": "15.0 °C",
                     "serie": [
-                        "13.4 °C"
+                        "15.0 °C"
                     ],
                     "data": "CAVONE"
                 },
                 {
                     "id": "276500",
                     "nome": "TERRANOVA DI POLLINO",
-                    "valore": "6.8 °C",
+                    "valore": "7.5 °C",
                     "serie": [
-                        "6.8 °C"
+                        "7.5 °C"
                     ],
                     "data": "SINNI"
                 },
                 {
                     "id": "420000",
                     "nome": "TITO",
-                    "valore": "11.0 °C",
+                    "valore": "11.6 °C",
                     "serie": [
-                        "11.0 °C"
+                        "11.6 °C"
                     ],
                     "data": "TANAGRO"
                 },
                 {
                     "id": "177000",
                     "nome": "TORRE ACCIO",
-                    "valore": "14.4 °C",
+                    "valore": "10.9 °C",
                     "serie": [
-                        "14.4 °C"
+                        "10.9 °C"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "54700",
                     "nome": "TRAMUTOLA",
-                    "valore": "12.2 °C",
+                    "valore": "11.9 °C",
                     "serie": [
-                        "12.2 °C"
+                        "11.9 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "276900",
                     "nome": "TURSI",
-                    "valore": "15.5 °C",
+                    "valore": "15.6 °C",
                     "serie": [
-                        "15.5 °C"
+                        "15.6 °C"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "699300",
                     "nome": "VAGLIO DI BASILICATA",
-                    "valore": "8.9 °C",
+                    "valore": "8.4 °C",
                     "serie": [
-                        "8.9 °C"
+                        "8.4 °C"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "418200",
                     "nome": "VENOSA",
-                    "valore": "13.3 °C",
+                    "valore": "13.8 °C",
                     "serie": [
-                        "13.3 °C"
+                        "13.8 °C"
                     ],
                     "data": "OFANTO"
                 }
@@ -2582,154 +2582,154 @@
                 {
                     "id": "331200",
                     "nome": "CASTELSARACENO",
-                    "valore": "273 °",
+                    "valore": "267 °",
                     "serie": [
-                        "273 °",
-                        "3.3 m/s",
-                        "3.8 m/s",
-                        "273 °",
-                        "9.3 m/s",
-                        "304 °"
+                        "267 °",
+                        "4.1 m/s",
+                        "4.4 m/s",
+                        "266 °",
+                        "8.9 m/s",
+                        "257 °"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "482200",
                     "nome": "GORGOGLIONE",
-                    "valore": "174 °",
+                    "valore": "182 °",
                     "serie": [
-                        "174 °",
-                        "4.1 m/s",
-                        "4.1 m/s",
-                        "174 °",
-                        "5.7 m/s",
-                        "169 °"
+                        "182 °",
+                        "7.7 m/s",
+                        "7.7 m/s",
+                        "182 °",
+                        "10.5 m/s",
+                        "188 °"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "418100",
                     "nome": "LAVELLO",
-                    "valore": "172 °",
+                    "valore": "149 °",
                     "serie": [
-                        "172 °",
-                        "3.9 m/s",
-                        "4.1 m/s",
-                        "172 °",
-                        "7.8 m/s",
-                        "186 °"
+                        "149 °",
+                        "2.9 m/s",
+                        "3.0 m/s",
+                        "149 °",
+                        "6.0 m/s",
+                        "139 °"
                     ],
                     "data": "OFANTO"
                 },
                 {
                     "id": "331900",
                     "nome": "MARATEA MASSA",
-                    "valore": "187 °",
+                    "valore": "205 °",
                     "serie": [
-                        "187 °",
-                        "3.8 m/s",
-                        "4.1 m/s",
-                        "185 °",
-                        "7.7 m/s",
-                        "187 °"
+                        "205 °",
+                        "1.9 m/s",
+                        "2.1 m/s",
+                        "206 °",
+                        "6.9 m/s",
+                        "213 °"
                     ],
                     "data": "NOCE"
                 },
                 {
                     "id": "277300",
                     "nome": "MARSICO NUOVO",
-                    "valore": "141 °",
+                    "valore": "126 °",
                     "serie": [
-                        "141 °",
-                        "1.7 m/s",
-                        "2.3 m/s",
-                        "147 °",
-                        "5.9 m/s",
-                        "119 °"
+                        "126 °",
+                        "1.4 m/s",
+                        "1.8 m/s",
+                        "122 °",
+                        "5.4 m/s",
+                        "144 °"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "948400",
                     "nome": "MIGLIONICO ARPAB",
-                    "valore": "133 °",
+                    "valore": "148 °",
                     "serie": [
-                        "133 °",
+                        "148 °",
                         "5.6 m/s",
                         "5.7 m/s",
-                        "133 °",
-                        "9.8 m/s",
-                        "126 °"
+                        "147 °",
+                        "10.8 m/s",
+                        "146 °"
                     ],
                     "data": "BRADANO"
                 },
                 {
                     "id": "418000",
                     "nome": "OPPIDO LUCANO",
-                    "valore": "172 °",
+                    "valore": "146 °",
                     "serie": [
-                        "172 °",
-                        "6.7 m/s",
-                        "6.8 m/s",
-                        "172 °",
-                        "8.9 m/s",
-                        "171 °"
+                        "146 °",
+                        "4.6 m/s",
+                        "5.2 m/s",
+                        "145 °",
+                        "9.6 m/s",
+                        "179 °"
                     ],
                     "data": "OFANTO"
                 },
                 {
                     "id": "699000",
                     "nome": "SALANDRA",
-                    "valore": "179 °",
+                    "valore": "195 °",
                     "serie": [
-                        "179 °",
-                        "2.3 m/s",
+                        "195 °",
                         "2.5 m/s",
-                        "178 °",
-                        "4.8 m/s",
-                        "196 °"
+                        "2.9 m/s",
+                        "194 °",
+                        "6.3 m/s",
+                        "225 °"
                     ],
                     "data": "BASENTO"
                 },
                 {
                     "id": "949700",
                     "nome": "SATRIANO DI LUCANIA ARPAB",
-                    "valore": "211 °",
+                    "valore": "177 °",
                     "serie": [
-                        "211 °",
-                        "0.4 m/s",
-                        "0.8 m/s",
-                        "229 °",
-                        "4.0 m/s",
-                        "131 °"
+                        "177 °",
+                        "1.9 m/s",
+                        "2.2 m/s",
+                        "178 °",
+                        "6.8 m/s",
+                        "164 °"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "233200",
                     "nome": "TERRA MONTONATA",
-                    "valore": "200 °",
+                    "valore": "166 °",
                     "serie": [
-                        "200 °",
-                        "1.5 m/s",
+                        "166 °",
+                        "0.8 m/s",
+                        "1.1 m/s",
+                        "168 °",
                         "1.6 m/s",
-                        "204 °",
-                        "2.6 m/s",
-                        "204 °"
+                        "140 °"
                     ],
                     "data": "CAVONE"
                 },
                 {
                     "id": "699300",
                     "nome": "VAGLIO DI BASILICATA",
-                    "valore": "161 °",
+                    "valore": "75 °",
                     "serie": [
-                        "161 °",
-                        "2.0 m/s",
-                        "2.1 m/s",
-                        "161 °",
-                        "3.9 m/s",
-                        "201 °"
+                        "75 °",
+                        "0.3 m/s",
+                        "1.0 m/s",
+                        "64 °",
+                        "4.3 m/s",
+                        "152 °"
                     ],
                     "data": "BASENTO"
                 }
@@ -2767,27 +2767,27 @@
                 {
                     "id": "418000",
                     "nome": "OPPIDO LUCANO",
-                    "valore": "1 cm",
+                    "valore": "2 cm",
                     "serie": [
-                        "1 cm"
+                        "2 cm"
                     ],
                     "data": "OFANTO"
                 },
                 {
                     "id": "907700",
                     "nome": "P_CORLETO PERTICARA",
-                    "valore": "1 cm",
+                    "valore": "0 cm",
                     "serie": [
-                        "1 cm"
+                        "0 cm"
                     ],
                     "data": ""
                 },
                 {
                     "id": "932200",
                     "nome": "P_RUVO DEL MONTE",
-                    "valore": "-9 cm",
+                    "valore": "-7 cm",
                     "serie": [
-                        "-9 cm"
+                        "-7 cm"
                     ],
                     "data": ""
                 },
@@ -2812,18 +2812,18 @@
                 {
                     "id": "54800",
                     "nome": "STIGLIANO",
-                    "valore": "1 cm",
+                    "valore": "0 cm",
                     "serie": [
-                        "1 cm"
+                        "0 cm"
                     ],
                     "data": "AGRI"
                 },
                 {
                     "id": "276500",
                     "nome": "TERRANOVA DI POLLINO",
-                    "valore": "4 cm",
+                    "valore": "3 cm",
                     "serie": [
-                        "4 cm"
+                        "3 cm"
                     ],
                     "data": "SINNI"
                 }
