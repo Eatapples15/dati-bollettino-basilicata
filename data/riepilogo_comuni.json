@@ -1,923 +1,923 @@
 {
-  "generato_il": "2026-12-28T13:07:03Z",
+  "generato_il": "2026-12-30T13:05:33Z",
   "finestra_giorni": 365,
   "comuni": {
     "ABRIOLA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "ACCETTURA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "ACERENZA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "ALBANO DI LUCANIA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "ALIANO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "ANZI": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "ARMENTO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "ATELLA": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "AVIGLIANO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "BALVANO": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "BANZI": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "BARAGIANO": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "BARILE": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "BELLA": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "BERNALDA": {
-      "green": 298,
+      "green": 297,
       "yellow": 43,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "BRIENZA": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "BRINDISI MONTAGNA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CALCIANO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CALVELLO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CALVERA": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CAMPOMAGGIORE": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CANCELLARA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CARBONE": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CASTELGRANDE": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CASTELLUCCIO INFERIORE": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CASTELLUCCIO SUPERIORE": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CASTELMEZZANO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CASTELSARACENO": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CASTRONUOVO DI SANT ANDREA": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CERSOSIMO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CHIAROMONTE": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CIRIGLIANO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "COLOBRARO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CORLETO PERTICARA": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "CRACO": {
-      "green": 301,
+      "green": 300,
       "yellow": 40,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "EPISCOPIA": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "FARDELLA": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "FERRANDINA": {
-      "green": 289,
+      "green": 288,
       "yellow": 52,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "FILIANO": {
-      "green": 297,
+      "green": 296,
       "yellow": 45,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "FORENZA": {
-      "green": 297,
+      "green": 296,
       "yellow": 45,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "FRANCAVILLA IN SINNI": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "GALLICCHIO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "GARAGUSO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "GENZANO DI LUCANIA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "GINESTRA": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "GORGOGLIONE": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "GRASSANO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "GROTTOLE": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "GRUMENTO NOVA": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "GUARDIA PERTICARA": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "IRSINA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "LAGONEGRO": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "LATRONICO": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "LAURENZANA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "LAURIA": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "LAVELLO": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MARATEA": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MARSICO NUOVO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MARSICOVETERE": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MASCHITO": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MATERA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MELFI": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MIGLIONICO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MISSANELLO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MOLITERNO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MONTALBANO JONICO": {
-      "green": 301,
+      "green": 300,
       "yellow": 40,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MONTEMILONE": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MONTEMURRO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MONTESCAGLIOSO": {
-      "green": 298,
+      "green": 297,
       "yellow": 43,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "MURO LUCANO": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "NEMOLI": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "NOEPOLI": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "NOVA SIRI": {
-      "green": 301,
+      "green": 300,
       "yellow": 40,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "OLIVETO LUCANO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "OPPIDO LUCANO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "PALAZZO SAN GERVASIO": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "PATERNO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "PESCOPAGANO": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "PICERNO": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "PIETRAGALLA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "PIETRAPERTOSA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "PIGNOLA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "PISTICCI": {
-      "green": 298,
+      "green": 297,
       "yellow": 43,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "POLICORO": {
-      "green": 301,
+      "green": 300,
       "yellow": 40,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "POMARICO": {
-      "green": 289,
+      "green": 288,
       "yellow": 52,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "POTENZA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "RAPOLLA": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "RAPONE": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "RIONERO IN VULTURE": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "RIPACANDIDA": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "RIVELLO": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "ROCCANOVA": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "ROTONDA": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "ROTONDELLA": {
-      "green": 301,
+      "green": 300,
       "yellow": 40,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "RUOTI": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "RUVO DEL MONTE": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SALANDRA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SAN CHIRICO NUOVO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SAN CHIRICO RAPARO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SAN COSTANTINO ALBANESE": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SAN FELE": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SAN GIORGIO LUCANO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SAN MARTINO DAGRI": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SAN MAURO FORTE": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SAN PAOLO ALBANESE": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SAN SEVERINO LUCANO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SANT ANGELO LE FRATTE": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SANT ARCANGELO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SARCONI": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SASSO DI CASTALDA": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SATRIANO DI LUCANIA": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SAVOIA DI LUCANIA": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SCANZANO JONICO": {
-      "green": 301,
+      "green": 300,
       "yellow": 40,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SENISE": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "SPINOSO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "STIGLIANO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "TEANA": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "TERRANOVA DI POLLINO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "TITO": {
-      "green": 272,
+      "green": 271,
       "yellow": 70,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "TOLVE": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "TRAMUTOLA": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "TRECCHINA": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "TRICARICO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "TRIVIGNO": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "TURSI": {
-      "green": 271,
+      "green": 270,
       "yellow": 70,
       "orange": 4,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "VAGLIO BASILICATA": {
-      "green": 299,
+      "green": 298,
       "yellow": 43,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "VALSINNI": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "VENOSA": {
-      "green": 298,
+      "green": 297,
       "yellow": 44,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "VIETRI DI POTENZA": {
-      "green": 283,
+      "green": 282,
       "yellow": 61,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "VIGGIANELLO": {
-      "green": 273,
+      "green": 272,
       "yellow": 71,
       "orange": 1,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     },
     "VIGGIANO": {
-      "green": 277,
+      "green": 276,
       "yellow": 65,
       "orange": 3,
       "red": 0,
-      "giorni": 345
+      "giorni": 344
     }
   }
 }
