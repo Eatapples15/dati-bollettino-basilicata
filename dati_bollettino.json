@@ -9,8 +9,8 @@
         "BASI A2": {
             "oggi": "green",
             "rischio_oggi": "Assenza di fenomeni significativi",
-            "domani": "green",
-            "rischio_domani": "Assenza di fenomeni significativi"
+            "domani": "yellow",
+            "rischio_domani": "Temporali"
         },
         "BASI B": {
             "oggi": "green",
@@ -21,14 +21,14 @@
         "BASI C": {
             "oggi": "green",
             "rischio_oggi": "Assenza di fenomeni significativi",
-            "domani": "green",
-            "rischio_domani": "Assenza di fenomeni significativi"
+            "domani": "yellow",
+            "rischio_domani": "Temporali"
         },
         "BASI D": {
             "oggi": "green",
             "rischio_oggi": "Assenza di fenomeni significativi",
-            "domani": "green",
-            "rischio_domani": "Assenza di fenomeni significativi"
+            "domani": "yellow",
+            "rischio_domani": "Idrogeologico + Temporali"
         },
         "BASI E1": {
             "oggi": "green",
@@ -43,9 +43,9 @@
             "rischio_domani": "Assenza di fenomeni significativi"
         }
     },
-    "url_bollettino": "https://centrofunzionale.regione.basilicata.it/ew/ew_pdf/a/Bollettino_Criticita_Regione_Basilicata_31_12_2026.pdf",
-    "data_bollettino": "31/12/2026",
-    "validita_inizio": "ore 14:00 del 31/12/2026",
-    "validita_fine": "ore 23:59 del 01/01/2027",
-    "generato_il": "2027-01-01T12:07:26Z"
+    "url_bollettino": "https://centrofunzionale.regione.basilicata.it/ew/ew_pdf/a/Bollettino_Criticita_Regione_Basilicata_01_01_2027.pdf",
+    "data_bollettino": "01/01/2027",
+    "validita_inizio": "ore 14:00 del 01/01/2027",
+    "validita_fine": "ore 23:59 del 02/01/2027",
+    "generato_il": "2027-01-01T12:10:52Z"
 }
