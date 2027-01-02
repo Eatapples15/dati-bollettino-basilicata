@@ -1728,5 +1728,10 @@
     "d": "2027-01-01",
     "f": "2027/01/01.json",
     "max_criticality": "green"
+  },
+  {
+    "d": "2027-01-02",
+    "f": "2027/01/02.json",
+    "max_criticality": "yellow"
   }
 ]
